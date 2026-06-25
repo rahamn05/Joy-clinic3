@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOY Clinic | Trusted Healthcare</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+<div id="loader">
+  
+  <img src="Logo.png" class="loader-logo">
+  
+  <h2>JOY Clinic</h2>
+  
+</div>
+<!-- NAVBAR -->
+
+<nav>
+  
+  <div class="logo">
+    
+    <img src="Logo.png" class="nav-logo">
+    
+    <h2>JOY Clinic</h2>
+    
+  </div>
+  
+  <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+  </div>
+  
+  <ul id="menu">
+    
+    <li><a href="#home">Home</a></li>
+    
+    <li><a href="#about">About</a></li>
+    
+    <li><a href="#services">Services</a></li>
+    
+    <li><a href="#facilities">Facilities</a></li>
+    
+    <li><a href="#gallery">Gallery</a></li>
+    
+    <li><a href="#contact">Contact</a></li>
+    
+  </ul>
+  
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+  
+  <div class="slider">
+    
+    <div class="slide active"></div>
+    
+    <div class="slide"></div>
+    
+    <div class="slide"></div>
+    
+  </div>
+  
+  <div class="overlay"></div>
+  
+  <div class="hero-content">
+    
+    <img src="Logo.png" class="hero-logo" alt="JOY Clinic">
+    
+    <h1>Trusted Healthcare for Every Family</h1>
+    
+    <p>
+      JOY Clinic provides compassionate, affordable and high-quality healthcare with experienced doctors, modern facilities and patient-centered care.
+    </p>
+    
+    <div class="buttons">
+      
+      <a href="#appointment" class="primary-btn">
+        Book Appointment
+      </a>
+      
+      <a href="tel:+919360394172" class="secondary-btn">
+        Call Now
+      </a>
+      
+      <a href="https://wa.me/919360394172" class="whatsapp-btn">
+        WhatsApp
+      </a>
+      
+    </div>
+    
+  </div>
+  
+</section>
+<section class="counter-section">
+  
+  <div class="counter-card">
+    <h2 class="counter" data-target="10">0</h2>
+    <p>Experienced Doctors</p>
+  </div>
+  
+  <div class="counter-card">
+    <h2 class="counter" data-target="5000">0</h2>
+    <p>Happy Patients</p>
+  </div>
+  
+  <div class="counter-card">
+    <h2 class="counter" data-target="15">0</h2>
+    <p>Healthcare Services</p>
+  </div>
+  
+  <div class="counter-card">
+    <h2 class="counter" data-target="10">0</h2>
+    <p>Years of Trusted Care</p>
+  </div>
+  
+</section>
+<section id="doctors" class="doctors">
+  
+  <h2>Our Doctors</h2>
+  
+  <div class="doctor-grid">
+    
+    <div class="doctor-card">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg">
+      <h3>Dr. John</h3>
+      <p>General Physician</p>
+    </div>
+    
+    <div class="doctor-card">
+      <img src="https://randomuser.me/api/portraits/women/45.jpg">
+      <h3>Dr. Priya</h3>
+      <p>Family Medicine</p>
+    </div>
+    
+    <div class="doctor-card">
+      <img src="https://randomuser.me/api/portraits/men/56.jpg">
+      <h3>Dr. Kumar</h3>
+      <p>Emergency Care</p>
+    </div>
+    
+  </div>
+  
+</section>
+<!-- ABOUT -->
+
+<section id="about" class="about" data-aos="fade-up">
+  
+  <div class="container">
+    
+    <h2>About JOY Clinic</h2>
+    
+    <p>
+      JOY Clinic is dedicated to delivering quality healthcare with compassion and professionalism.
+      We provide comprehensive medical care, advanced laboratory services, ECG facilities,
+      observation beds, wound care, and home visits for elderly patients.
+    </p>
+    
+  </div>
+  
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="services">
+  
+  <h2 data-aos="fade-up">Our Services</h2>
+  
+  <div class="service-grid">
+    
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-user-doctor"></i>
+      <h3>Outpatient Consultation</h3>
+      <p>Expert consultation for all age groups.</p>
+    </div>
+    
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-bed"></i>
+      <h3>Observation Beds</h3>
+      <p>Pediatric & Geriatric observation beds available.</p>
+    </div>
+    
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-bandage"></i>
+      <h3>Dressing & Wound Care</h3>
+      <p>Professional wound dressing and treatment.</p>
+    </div>
+    
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-heart-pulse"></i>
+      <h3>ECG</h3>
+      <p>Quick and accurate ECG services.</p>
+    </div>
+    
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-flask"></i>
+      <h3>Laboratory</h3>
+      <p>Advanced laboratory testing facilities.</p>
+    </div>
+    
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-house-medical"></i>
+      <h3>Home Visit</h3>
+      <p>Home visits for elderly patients.</p>
+    </div>
+    
+  </div>
+  
+</section>
+<!-- FACILITIES -->
+
+<section id="facilities" class="facilities">
+  
+  <h2 data-aos="fade-up">Our Facilities</h2>
+  
+  <div class="facility-grid">
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-bandage"></i>
+      <h3>Dressing & Wound Care</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-flask"></i>
+      <h3>Laboratory</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-heart-pulse"></i>
+      <h3>ECG Facility</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-wheelchair"></i>
+      <h3>Wheelchair Assistance</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-chair"></i>
+      <h3>Waiting Area</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-motorcycle"></i>
+      <h3>Two Wheeler Parking</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-house-medical"></i>
+      <h3>Home Visit Facility</h3>
+    </div>
+    
+    <div class="facility-card" data-aos="zoom-in">
+      <i class="fas fa-hand-holding-heart"></i>
+      <h3>Free Medical Camps</h3>
+    </div>
+    
+  </div>
+  
+</section>
+
+<!-- WHY CHOOSE -->
+
+<section class="why">
+  
+  <h2 data-aos="fade-up">Why Choose JOY Clinic?</h2>
+  
+  <div class="why-grid">
+    
+    <div class="why-card">
+      <i class="fas fa-user-doctor"></i>
+      <h3>Experienced Doctors</h3>
+    </div>
+    
+    <div class="why-card">
+      <i class="fas fa-hand-holding-dollar"></i>
+      <h3>Affordable Healthcare</h3>
+    </div>
+    
+    <div class="why-card">
+      <i class="fas fa-microscope"></i>
+      <h3>Advanced Laboratory</h3>
+    </div>
+    
+    <div class="why-card">
+      <i class="fas fa-heart"></i>
+      <h3>Compassionate Care</h3>
+    </div>
+    
+    <div class="why-card">
+      <i class="fas fa-stethoscope"></i>
+      <h3>Fast Diagnosis</h3>
+    </div>
+    
+    <div class="why-card">
+      <i class="fas fa-house-medical"></i>
+      <h3>Home Care Support</h3>
+    </div>
+    
+  </div>
+  
+</section>
+
+<!-- WORKING HOURS -->
+
+<section class="hours">
+  
+  <h2>Working Hours</h2>
+  
+  <div class="hours-card">
+    
+    <h3>Laboratory</h3>
+    
+    <p>From 7:30 AM</p>
+    
+    <hr>
+    
+    <h3>Clinic</h3>
+    
+    <p>Morning : 9:30 AM – 2:00 PM</p>
+    
+    <p>Evening : 5:30 PM – 9:30 PM</p>
+    
+  </div>
+  
+</section>
+<!-- GALLERY -->
+
+<section id="gallery" class="gallery">
+  
+  <h2 data-aos="fade-up">Gallery</h2>
+  
+  <div class="gallery-grid">
+    
+    <img src="https://images.unsplash.com/photo-1580281657527-47f249e8f4df?w=600" alt="Clinic">
+    
+    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600" alt="Reception">
+    
+    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600" alt="Lab">
+    
+    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=600" alt="ECG">
+    
+    <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600" alt="Waiting">
+    
+    <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600" alt="Doctor">
+    
+  </div>
+  
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+  
+  <h2>Patient Testimonials</h2>
+  
+  <div class="testimonial-grid">
+    
+    <div class="testimonial-card">
+      
+      ★★★★★
+      
+      <p>"Excellent care and friendly staff."</p>
+      
+      <h4>- Patient</h4>
+      
+    </div>
+    
+    <div class="testimonial-card">
+      
+      ★★★★★
+      
+      <p>"Very clean clinic and professional doctors."</p>
+      
+      <h4>- Patient</h4>
+      
+    </div>
+    
+    <div class="testimonial-card">
+      
+      ★★★★★
+      
+      <p>"Highly recommended for family healthcare."</p>
+      
+      <h4>- Patient</h4>
+      
+    </div>
+    
+  </div>
+  
+</section>
+
+<!-- FAQ -->
+
+<section class="faq">
+  
+  <h2>Frequently Asked Questions</h2>
+  
+  <div class="faq-item">
+    
+    <h3>What services do you provide?</h3>
+    
+    <p>General consultation, ECG, laboratory, wound care, home visits and more.</p>
+    
+  </div>
+  
+  <div class="faq-item">
+    
+    <h3>Do you offer home visits?</h3>
+    
+    <p>Yes, for elderly patients.</p>
+    
+  </div>
+  
+  <div class="faq-item">
+    
+    <h3>When does the laboratory open?</h3>
+    
+    <p>Every day from 7:30 AM.</p>
+    
+  </div>
+  
+</section>
+<!-- APPOINTMENT -->
+
+<section id="appointment" class="appointment">
+
+<h2>Book an Appointment</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Request Appointment</button>
+
+</form>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<p><strong>Phone:</strong> +91 93603 94172</p>
+
+<p><strong>Phone:</strong> +91 88706 24484</p>
+
+<p><strong>Address:</strong><br>
+Joy Clinic,<br>
+Kalikovil Street,<br>
+Near Deen Store,<br>
+Thangachimadam,<br>
+Tamil Nadu
+</p>
+
+<div class="contact-buttons">
+
+<a href="tel:+919360394172" class="call-btn">Call Now</a>
+
+<a href="https://wa.me/919360394172" class="wa-btn">WhatsApp</a>
+
+</div>
+
+<iframe
+src="https://maps.google.com/maps?q=Thangachimadam&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy">
+</iframe>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<img src="Logo.png" class="footer-logo">
+
+<h3>JOY Clinic</h3>
+
+<p>A New Beginning In Health</p>
+
+<p>© 2026 JOY Clinic. All Rights Reserved.</p>
+
+</footer>
+
+<!-- FLOATING BUTTONS -->
+
+<a href="https://wa.me/919360394172" class="floating-whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="tel:+919360394172" class="floating-call">
+<i class="fas fa-phone"></i>
+</a>
+
+<button onclick="topFunction()" id="topBtn">
+↑
+</button>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
